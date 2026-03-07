@@ -147,7 +147,8 @@ public class Main {
 	    }
 	    
 	    public static void nombreCorreo(String apellido, String nombre) {
-	    	
+	    	apellido = apellido.toLowerCase();
+	    	nombre = nombre.toLowerCase();
 	    	System.out.println(nombre+apellido+"@umg.edu.gt");
 	    	
 	    	
