@@ -14,7 +14,7 @@ public class Main {
              System.out.println(" 1.Tabla de multiplicar");
              System.out.println(" 2. Numeros primos ");
              System.out.println(" 3. Nombre  a Correo");
-             System.out.println(" 4.");
+             System.out.println(" 4.	Nombre a Usuario");
              System.out.println(" 5. SALIR ");
              System.out.print("Seleccione una opción: ");
              
@@ -33,15 +33,13 @@ public class Main {
                     	 ;
                          break;
                      case 4:
-
+                    	 nombreUsuario();
                      	;
                          break;
                      case 5:
     
                      	;
-                     case 6:
-                    	 
-                     ;
+
                      break;
                      default:
                          System.out.println("Opción inválida.");
@@ -154,6 +152,24 @@ public class Main {
 	    	
 	    }
 	    
+	    public static void nombreUsuario() {
+	    	String nombre, apellido;
+	    	System.out.println("ingrese su Nombre : ");
+	    	nombre  =sc.next();
+	    	System.out.println("ingrese su apellido : ");
+	    	apellido  =sc.next();
+	    	usuarioNombre(nombre, apellido);
+	    }
+	    
+	    public static void usuarioNombre(String apellido, String nombre) {
+	    	apellido = apellido.toLowerCase();
+	    	nombre = nombre.toLowerCase();
+	    	char Ini = nombre.charAt(0);
+	    	
+	    	System.out.println(Ini+apellido+" este es su usuario");
+	    	
+	    	
+	    }
 	    
 	    
 	    
